@@ -1,0 +1,9 @@
+name: never
+on: workflow_dispatch
+permissions: {}
+jobs:
+  nothing:
+    runs-on: ubuntu-latest
+    if: false
+    steps:
+      - run: "true"
